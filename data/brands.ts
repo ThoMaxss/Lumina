@@ -1,0 +1,17 @@
+export const brands = [
+  { name: "Cocoon", logo: "/brand-1.png" },
+  { name: "La Roche-Posay", logo: "/brand-2.png" },
+  { name: "L'Oréal", logo: "/brand-3.png" },
+  { name: "Lancôme", logo: "/brand-4.svg" },
+  { name: "Hermès", logo: "/brand-5.png" },
+  { name: "Gucci", logo: "/brand-6.svg" },
+  { name: "Creed", logo: "/brand-7.png" },
+  { name: "Le Labo", logo: "/brand-8.png" },
+  { name: "Roja", logo: "/brand-9.png" },
+  { name: "Dove", logo: "/brand-10.svg" },
+  { name: "Xerjoff", logo: "/brand-11.png" },
+  { name: "Romand", logo: "/brand-12.png" },
+  { name: "Garnier", logo: "/brand-13.png" },
+  { name: "Maybelline", logo: "/brand-14.png" },
+  { name: "Bath & Body Works", logo: "/brand-15.png" },
+];
